@@ -149,12 +149,12 @@ on:
         type: boolean
         description: "是否添加NoMount挂载元模块？//Add NoMount metamodule?"
         required: true
-        default: false
+        default: true
       UNICODE_BYPASS:
         type: boolean
         description: "是否添加Unicode不可见字码点绕过读取漏洞修复？//Add patch for Unicode invisible code point read bypass vulnerability?"
         required: true
-        default: false
+        default: true
       SCHED_HMBIRD:
         type: boolean
         description: "是否添加风驰驱动1.0？//Add Fengchi (HMBIRD) Driver 1.0?"
