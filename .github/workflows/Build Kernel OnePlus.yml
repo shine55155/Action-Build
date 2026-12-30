@@ -67,6 +67,7 @@ on:
           - oneplus_ace6_ultra
           - oneplus_16
           - oneplus_16_aosp
+          - realme_gt_neo3_u
       SUSFS_CI:
         type: choice
         description: "SUSFS模块下载调用方向//SUSFS module branch"
