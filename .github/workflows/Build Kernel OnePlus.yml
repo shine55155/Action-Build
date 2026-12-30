@@ -124,7 +124,7 @@ on:
       RESUBLEVEL:
         description: "自定义内核等级欺骗(SUBLEVEL)//Custom kernel SUBLEVEL spoofing"
         required: false
-        default: ""
+        default: "209"
       FAST_BUILD:
         type: boolean
         description: "是否启用极速构建？//Enable ultra-fast build?"
